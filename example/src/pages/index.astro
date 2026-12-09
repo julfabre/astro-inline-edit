@@ -1,0 +1,24 @@
+---
+import { getTexts } from '@jufabre/astro-inline-edit/texts';
+
+const { t, raw, list } = await getTexts('home');
+const features = list<string>('hero.features');
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>{raw('meta.title')}</title>
+		<style>
+			body { font-family: system-ui, sans-serif; max-width: 640px; margin: 64px auto; line-height: 1.6; }
+			.accent { color: #635bff; }
+		</style>
+	</head>
+	<body>
+		<h1 set:html={t('hero.title')} />
+		<p set:html={t('hero.text')} />
+		<ul>
+			{features.map((_, i) => <li set:html={t(`hero.features.${i}`)} />)}
+		</ul>
+	</body>
+</html>

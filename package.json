@@ -1,0 +1,55 @@
+{
+  "name": "@jufabre/astro-inline-edit",
+  "version": "0.1.0",
+  "description": "Edit your Astro site's texts directly on the page in dev mode. Texts live in YAML files in your repo: no CMS, no React, nothing added to the production build.",
+  "type": "module",
+  "license": "MIT",
+  "author": "JuF",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/julfabre/astro-inline-edit.git"
+  },
+  "homepage": "https://github.com/julfabre/astro-inline-edit#readme",
+  "bugs": "https://github.com/julfabre/astro-inline-edit/issues",
+  "keywords": [
+    "astro-integration",
+    "withastro",
+    "astro",
+    "inline-editing",
+    "visual-editing",
+    "dev-toolbar",
+    "content",
+    "yaml",
+    "cms"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./texts": {
+      "types": "./src/texts.d.ts",
+      "default": "./src/texts.js"
+    },
+    "./format": "./src/format.js",
+    "./yaml-edit": "./src/yaml-edit.js"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "astro": ">=5.0.0"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

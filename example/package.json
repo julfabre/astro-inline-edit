@@ -1,0 +1,13 @@
+{
+  "name": "astro-inline-edit-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build"
+  },
+  "dependencies": {
+    "@jufabre/astro-inline-edit": "file:..",
+    "astro": "^7.4.14"
+  }
+}

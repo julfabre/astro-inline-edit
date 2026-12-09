@@ -1,0 +1,16 @@
+# Texts of the home page. Run `npm run dev`, then click the pencil icon in the Astro dev toolbar.
+
+meta:
+  title: Inline edit demo
+
+hero:
+  title: |-
+    Edit this title
+    [right on the page.]{.accent}
+  text: >-
+    Texts live in YAML files in your repository. In dev mode, click any text to change it: the file
+    is rewritten and the page updates instantly. See [the docs](https://github.com/julfabre/astro-inline-edit).
+  features:
+    - No CMS, no database
+    - No React
+    - Nothing added to the production build
